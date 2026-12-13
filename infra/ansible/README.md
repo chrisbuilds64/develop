@@ -16,4 +16,4 @@ Ansible playbooks for server provisioning.
 
 ## Phase
 
-Phase 2. See [ADR-003](../../docs/adr/003-environment-strategy.md) for environment strategy.
+Phase 2. See [ADR-003](../../docs/adr/ADR-004-environment-strategy.md) for environment strategy.
