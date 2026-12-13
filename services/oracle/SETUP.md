@@ -255,4 +255,4 @@ EXIT" | sql -s system/OracleLocal26ai@localhost:1521/FREEPDB1
 
 This Oracle setup is one layer of the full reference stack. See the [architecture overview](../../README.md) for how Oracle, ORDS, and the Python API fit together.
 
-The Python API is the **only** application interface to this database. See [ADR-002](../../docs/adr/002-api-only-db-access.md).
+The Python API is the **only** application interface to this database. See [ADR-002](../../docs/adr/ADR-003-api-only-db-access.md).
