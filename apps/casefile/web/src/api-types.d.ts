@@ -1201,12 +1201,18 @@ export interface components {
             slot: string;
             /** Step Id */
             step_id: string;
-            /** File */
+            /**
+             * File
+             * Format: binary
+             */
             file: string;
         };
         /** Body_post_mail_api_mail_post */
         Body_post_mail_api_mail_post: {
-            /** File */
+            /**
+             * File
+             * Format: binary
+             */
             file: string;
         };
         /** CaseCard */
